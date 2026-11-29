@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+<line x1="60" y1="25" x2="60" y2="580" stroke="#6B4226" stroke-width="14" stroke-linecap="round"/>
+<circle cx="60" cy="20" r="12" fill="#D4AF37"/>
+<line x1="60" y1="60" x2="74" y2="60" stroke="#6B4226" stroke-width="6" stroke-linecap="round"/>
+<line x1="60" y1="200" x2="74" y2="200" stroke="#6B4226" stroke-width="6" stroke-linecap="round"/>
+<rect x="74" y="45" width="270" height="170" fill="#C0392B" rx="6" stroke="rgba(0,0,0,0.25)" stroke-width="3"/>
+<text x="209" y="158" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF" text-anchor="middle">الهند</text>
+</svg>

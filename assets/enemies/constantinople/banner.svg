@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" >
+<line x1="200" y1="20" x2="200" y2="580" stroke="#8C6D1F" stroke-width="12" stroke-linecap="round"/><circle cx="200" cy="18" r="13" fill="#C9A227"/><line x1="196" y1="52" x2="392" y2="52" stroke="#C9A227" stroke-width="9" stroke-linecap="round"/><rect x="200" y="52" width="188" height="250" fill="#5B2A86" stroke="#C9A227" stroke-width="4"/><text x="294" y="185" font-size="30" fill="#FFD700" text-anchor="middle" font-family="sans-serif" font-weight="bold">القسطنطينية</text><line x1="200" y1="302" x2="388" y2="302" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
+</svg>
