@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>خلفية لوحة بورق عتيق — قابلة للتمدد</title>
+  <defs>
+    <radialGradient id="paper" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0" stop-color="#f6ecd2"/><stop offset="1" stop-color="#e0cda2"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="396" height="296" rx="14" fill="url(#paper)" stroke="#8a6508" stroke-width="3"/>
+  <rect x="10" y="10" width="380" height="280" rx="10" fill="none" stroke="#c9a227" stroke-width="1.5" opacity="0.7"/>
+  <g fill="#8a6508" opacity="0.12">
+    <circle cx="70" cy="60" r="9"/><circle cx="330" cy="240" r="12"/><circle cx="330" cy="55" r="7"/>
+    <circle cx="80" cy="240" r="7"/><circle cx="200" cy="150" r="14"/>
+  </g>
+  <path d="M 28 20 L 32 24 L 36 28 L 32 32 L 28 36 L 24 32 L 20 28 L 24 24 Z" fill="#c9a227" opacity="0.9"/>
+  <path d="M 372 20 L 376 24 L 380 28 L 376 32 L 372 36 L 368 32 L 364 28 L 368 24 Z" fill="#c9a227" opacity="0.9"/>
+  <path d="M 28 264 L 32 268 L 36 272 L 32 276 L 28 280 L 24 276 L 20 272 L 24 268 Z" fill="#c9a227" opacity="0.9"/>
+  <path d="M 372 264 L 376 268 L 380 272 L 376 276 L 372 280 L 368 276 L 364 272 L 368 268 Z" fill="#c9a227" opacity="0.9"/>
+</svg>

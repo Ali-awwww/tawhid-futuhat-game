@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>أيقونة لعبة توحيد وفتوحات — الراية البيضاء «الله أكبر»</title>
+  <defs>
+    <!-- خلفية داكنة: كحلي داكن إلى أسود، أفتح خلف العلم -->
+    <radialGradient id="bg" cx="56%" cy="38%" r="85%">
+      <stop offset="0%" stop-color="#1c2f4d"/>
+      <stop offset="45%" stop-color="#0d1828"/>
+      <stop offset="100%" stop-color="#04070d"/>
+    </radialGradient>
+    <!-- توهج خفيف خلف العلم ليبرز الأبيض -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5d97a" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#f5d97a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#f5d97a" stop-opacity="0"/>
+    </radialGradient>
+    <!-- ذهب السارية -->
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8a6414"/>
+      <stop offset="35%" stop-color="#f0d47a"/>
+      <stop offset="60%" stop-color="#c9a227"/>
+      <stop offset="100%" stop-color="#7a5a10"/>
+    </linearGradient>
+    <!-- تدرج قماش العلم: أبيض مع طيات رمادية خفيفة -->
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#f4f4f4"/>
+      <stop offset="52%" stop-color="#ffffff"/>
+      <stop offset="76%" stop-color="#ececec"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <!-- ظل ناعم تحت العلم -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- الخلفية -->
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+  <ellipse cx="600" cy="380" rx="430" ry="310" fill="url(#glow)"/>
+
+  <!-- ظل الأرضية تحت السارية -->
+  <ellipse cx="330" cy="905" rx="150" ry="26" fill="#000000" opacity="0.5"/>
+
+  <!-- العلم الأبيض المتموج -->
+  <g filter="url(#softShadow)">
+    <path d="M 314 190
+             C 450 165, 620 205, 700 185
+             C 780 168, 850 180, 900 172
+             L 900 560
+             C 820 575, 720 545, 620 562
+             C 520 578, 420 552, 314 575
+             Z"
+          fill="url(#cloth)" stroke="#d4d4d4" stroke-width="4"/>
+  </g>
+
+  <!-- الكتابة: الله أكبر — خط كوفي عريض واضح -->
+  <text x="607" y="352" font-family="'Noto Kufi Arabic', sans-serif" font-size="148" font-weight="900"
+        fill="#141414" text-anchor="middle">الله</text>
+  <text x="607" y="505" font-family="'Noto Kufi Arabic', sans-serif" font-size="148" font-weight="900"
+        fill="#141414" text-anchor="middle">أكبر</text>
+
+  <!-- السارية الذهبية -->
+  <rect x="300" y="150" width="30" height="748" rx="14" fill="url(#gold)" stroke="#6d5208" stroke-width="2"/>
+  <!-- كرة ذهبية في الأعلى -->
+  <circle cx="315" cy="136" r="24" fill="url(#gold)" stroke="#6d5208" stroke-width="2"/>
+  <circle cx="307" cy="128" r="7" fill="#ffffff" opacity="0.55"/>
+
+  <!-- إطار ذهبي خفيف حول الأيقونة -->
+  <rect x="10" y="10" width="1004" height="1004" rx="130" fill="none" stroke="#c9a227" stroke-opacity="0.22" stroke-width="5"/>
+</svg>

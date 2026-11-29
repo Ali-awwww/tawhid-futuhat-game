@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- أسد الحبشة — إعادة رسم دورة 0452 (م-1): جالس بلبدة ملساء منسابة ولون
+     كستنائي داكن، ليميز عن أسد فارس الواقف الذهبي ذي اللبدة الحلقية والشمس.
+     بلا عيون إطلاقاً — الوجه جانب أملس، والأنف مثلث داكن فقط. -->
+<!-- الذيل ملتف حول الكفين على الأرض -->
+<path d="M80,74 Q94,80 90,89 Q84,94 68,92" stroke="#8A5A1E" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="66" cy="92" rx="4.5" ry="5.5" fill="#4A2A08" transform="rotate(25 66 92)"/>
+<!-- الجسم جالساً: صدر أمامي وردف مستدير على الأرض -->
+<path d="M36,42 Q34,36 40,34 L58,32 Q74,36 82,50 Q87,62 85,76 Q84,86 80,90 L32,90 Q28,74 30,60 Q31,48 36,42 Z" fill="#8A5A1E" stroke="#4A2A08" stroke-width="2" stroke-linejoin="round"/>
+<!-- الرجلان الأماميتان عموديتان أمام الصدر -->
+<rect x="30" y="58" width="6.5" height="32" rx="3" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.5"/>
+<ellipse cx="33.2" cy="91" rx="4" ry="2.2" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.2"/>
+<rect x="41" y="58" width="6.5" height="32" rx="3" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.5"/>
+<ellipse cx="44.2" cy="91" rx="4" ry="2.2" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.2"/>
+<!-- خط بطن خفيف -->
+<path d="M52,72 Q64,75 76,71" stroke="#C89B62" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round"/>
+<!-- اللبدة: كتلة ملساء منسابة بفصوص منحنية (لا حلقات) خلف الرأس وعلى الكتف -->
+<path d="M28,18 Q40,6 54,14 Q66,20 62,32 Q70,38 60,46 Q66,54 54,58 Q44,64 34,58 Q24,52 24,42 Q18,30 28,18 Z" fill="#6B4214" stroke="#4A2A08" stroke-width="2" stroke-linejoin="round"/>
+<path d="M32,24 Q40,16 50,21 Q58,26 54,34 Q60,40 52,45 Q46,50 38,46 Q30,41 31,33 Q29,28 32,24 Z" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.5" stroke-linejoin="round"/>
+<!-- الأذن -->
+<path d="M30,26 L33,16 L38,24 Z" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.5" stroke-linejoin="round"/>
+<!-- الرأس جانباً يساراً: خطم أملس بلا عين -->
+<path d="M34,26 Q22,26 17,34 Q13,41 16,47 Q20,53 28,52 Q36,50 38,41 Q39,31 34,26 Z" fill="#8A5A1E" stroke="#4A2A08" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="18" cy="47" rx="4.5" ry="3.5" fill="#8A5A1E" stroke="#4A2A08" stroke-width="1.5"/>
+<path d="M13,44 L9.5,47 L13,50 Z" fill="#3B2F1E"/>
+</svg>

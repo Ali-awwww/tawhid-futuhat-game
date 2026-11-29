@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>زر الصوت</title>
+  <circle cx="24" cy="24" r="20" fill="#2e2418" stroke="#c9a227" stroke-width="2.5"/>
+  <path d="M 13 20 L 19 20 L 26 13 L 26 35 L 19 28 L 13 28 Z" fill="#c9a227"/>
+  <path d="M 30 19 Q 35 24 30 29" fill="none" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 33 15 Q 40 24 33 33" fill="none" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

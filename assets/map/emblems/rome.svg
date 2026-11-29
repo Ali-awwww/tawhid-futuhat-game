@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- نسر بلاد الروم — منظر جانبي: رأس كبير بمنقار معقوف واضح، جناح مطوي مرفوع، ذيل مروحي، بلا عيون -->
+<!-- الذيل المروحي خلف الجسم -->
+<path d="M 36 66 L 18 88 L 27 84 L 30 90 L 35 83 L 41 89 L 44 70 Z" fill="#D4A017" stroke="#8A6D1B" stroke-width="2" stroke-linejoin="round"/>
+<!-- الجناح المطوي المرفوع: ريش متداخل يصعد للخلف -->
+<ellipse cx="30" cy="32" rx="6.5" ry="18" fill="#D4A017" stroke="#8A6D1B" stroke-width="2" transform="rotate(-28 30 32)"/>
+<ellipse cx="38" cy="40" rx="6.5" ry="15" fill="#D4A017" stroke="#8A6D1B" stroke-width="2" transform="rotate(-24 38 40)"/>
+<ellipse cx="45" cy="47" rx="6" ry="12" fill="#E8C84A" stroke="#8A6D1B" stroke-width="2" transform="rotate(-18 45 47)"/>
+<!-- الجسم -->
+<ellipse cx="50" cy="62" rx="17" ry="11" fill="#D4A017" stroke="#8A6D1B" stroke-width="2" transform="rotate(-8 50 62)"/>
+<path d="M 40 62 Q 50 66 60 61" fill="none" stroke="#8A6D1B" stroke-width="1.5" opacity="0.6"/>
+<!-- العنق -->
+<path d="M 58 52 L 66 44 L 72 52 L 66 58 Z" fill="#D4A017" stroke="#8A6D1B" stroke-width="2" stroke-linejoin="round"/>
+<!-- الرأس الكبير -->
+<circle cx="66" cy="38" r="11.5" fill="#D4A017" stroke="#8A6D1B" stroke-width="2"/>
+<!-- المنقار المعقوف الكبير: يبرز للأمام ثم ينعقف للأسفل بخطاف حاد عميق -->
+<path d="M 73 29 L 89 33 Q 95 37 91 43 L 87 52 Q 85 56 82 51 L 78 43 Q 74 36 73 29 Z" fill="#8A6D1B" stroke="#8A6D1B" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 76 32 L 88 36" stroke="#E8C84A" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 84 46 Q 86 50 84 53" stroke="#E8C84A" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</svg>

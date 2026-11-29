@@ -1,0 +1,10 @@
+# Cloudflare Pages — ترويسات التخزين المؤقت للعبة «توحيد وفتوحات»
+# ملف إعدادات نشر فقط؛ لا يمس كود اللعبة.
+# index.html بلا تخزين مؤقت (حتى يصل التحديث فوراً)، والأصول ساعة واحدة
+# (أسماء الملفات ثابتة بين الإصدارات، فلا تخزين طويل حتى لا تُعرض أصول قديمة).
+/index.html
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=3600
+/js/*
+  Cache-Control: public, max-age=3600

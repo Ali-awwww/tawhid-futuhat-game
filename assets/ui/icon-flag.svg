@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>أيقونة العلم الأبيض الصغير — منطقة مفتوحة</title>
+  <g transform="translate(20 25) scale(0.85)">
+    <line x1="0" y1="-26" x2="0" y2="26" stroke="#6b5b45" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="0" cy="-28" r="3" fill="#c9a227"/>
+    <path d="M 2 -26 C 12 -28, 22 -24, 30 -26 L 30 -6 C 22 -4, 12 -8, 2 -6 Z" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+  </g>
+</svg>

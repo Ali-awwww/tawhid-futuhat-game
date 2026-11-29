@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>فعل المدد — تعزيزات</title>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="#2e2418" stroke="#c9a227" stroke-width="3"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.45"/>
+    <circle cx="18" cy="26" r="6" fill="#000000" stroke="#f2e8cf" stroke-width="1.2"/>
+    <line x1="18" y1="32" x2="18" y2="44" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+    <line x1="18" y1="44" x2="14.5" y2="52" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="18" y1="44" x2="21.5" y2="52" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 13 23 A 6 6 0 0 1 23 23" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="32" cy="26" r="6" fill="#000000" stroke="#f2e8cf" stroke-width="1.2"/>
+    <line x1="32" y1="32" x2="32" y2="44" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+    <line x1="32" y1="44" x2="28.5" y2="52" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="32" y1="44" x2="35.5" y2="52" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 27 23 A 6 6 0 0 1 37 23" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="46" cy="26" r="6" fill="#000000" stroke="#f2e8cf" stroke-width="1.2"/>
+    <line x1="46" y1="32" x2="46" y2="44" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+    <line x1="46" y1="44" x2="42.5" y2="52" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="46" y1="44" x2="49.5" y2="52" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 41 23 A 6 6 0 0 1 51 23" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

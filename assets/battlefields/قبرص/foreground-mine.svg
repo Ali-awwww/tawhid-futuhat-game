@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="130 824 212 148" width="212" height="148">
+<defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fbde6"/><stop offset="0.55" stop-color="#a5d3ec"/><stop offset="1" stop-color="#e9f5fb"/>
+    </linearGradient>
+    
+<g id="mineShape">
+  <polygon points="0,112 14,72 44,54 72,76 102,50 132,68 156,58 172,112" fill="#7d7d78"/>
+  <polygon points="14,72 44,54 58,86 30,100" fill="#8f8f8a"/>
+  <polygon points="72,76 102,50 118,84 92,102" fill="#8f8f8a"/>
+  <polygon points="102,50 132,68 148,96 118,84" fill="#6a6a65"/>
+  <polygon points="44,54 72,76 58,86" fill="#a3a39d"/>
+  <polygon points="0,112 14,72 30,100 18,112" fill="#5f5f5a"/>
+  <polygon points="132,68 156,58 172,112 148,96" fill="#5f5f5a"/>
+  <ellipse cx="86" cy="110" rx="88" ry="6" fill="#000000" opacity="0.12"/>
+  <polygon points="58,58 66,8 80,48 74,64" fill="#f7c948"/>
+  <polygon points="66,8 80,48 74,64 66,56" fill="#e8a91c"/>
+  <polygon points="58,58 66,8 66,56 62,62" fill="#ffe98a"/>
+  <polygon points="96,62 110,4 124,54 114,68" fill="#f7c948"/>
+  <polygon points="110,4 124,54 114,68 108,58" fill="#e8a91c"/>
+  <polygon points="96,62 110,4 108,58 102,64" fill="#ffe98a"/>
+  <polygon points="30,72 40,34 54,68 44,76" fill="#f7c948"/>
+  <polygon points="40,34 54,68 44,76 38,66" fill="#e8a91c"/>
+  <polygon points="126,74 136,42 148,70 140,78" fill="#e8a91c"/>
+  <polygon points="136,42 148,70 140,78 134,70" fill="#f7c948"/>
+  <circle cx="70" cy="26" r="3" fill="#fff3b0"/>
+  <circle cx="114" cy="22" r="3" fill="#fff3b0"/>
+  <circle cx="44" cy="50" r="2.4" fill="#fff3b0"/>
+</g>
+
+  </defs><defs><linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#6fb4d2"/><stop offset="1" stop-color="#3f8aa8"/></linearGradient></defs><defs>
+  <linearGradient id="gGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#c3b28f"/><stop offset="1" stop-color="#a08b68"/>
+  </linearGradient>
+</defs>
+<g id="mine-left">
+    <use xlink:href="#mineShape" x="150" y="838"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <title>راية التوحيد — علم أبيض مكتوب عليه الله أكبر</title>
+  <!-- قاعدة حجرية صغيرة -->
+  <rect x="150" y="740" width="100" height="34" rx="6" fill="#8a8a8a"/>
+  <rect x="165" y="718" width="70" height="24" rx="5" fill="#9c9c9c"/>
+  <!-- سارية طويلة رمادية/بنية -->
+  <rect x="193" y="60" width="14" height="668" rx="7" fill="#6b5b45"/>
+  <circle cx="200" cy="56" r="12" fill="#c9a227"/>
+  <!-- علم قماشي أبيض متمايل قليلاً (حواف منحنية توحي بالتمايل مع الريح) -->
+  <path d="M 207 90
+           C 260 78, 320 96, 368 82
+           C 356 160, 372 240, 360 320
+           C 320 336, 260 318, 207 332
+           Z"
+        fill="#ffffff" stroke="#d9d9d9" stroke-width="3"/>
+  <!-- الكتابة: الله أكبر -->
+  <text x="285" y="185" font-family="sans-serif" font-size="52" font-weight="bold"
+        fill="#111111" text-anchor="middle">الله</text>
+  <text x="285" y="255" font-family="sans-serif" font-size="52" font-weight="bold"
+        fill="#111111" text-anchor="middle">أكبر</text>
+</svg>

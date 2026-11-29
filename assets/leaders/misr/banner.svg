@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+<title>banner - قائد مصر</title>
+<defs>
+<radialGradient id="bodyGrad" cx="35%" cy="28%" r="85%">
+<stop offset="0%" stop-color="#A63E3E"/><stop offset="55%" stop-color="#722626"/><stop offset="100%" stop-color="#471414"/>
+</radialGradient>
+<linearGradient id="limbGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#9A3636"/><stop offset="50%" stop-color="#722626"/><stop offset="100%" stop-color="#4E1818"/>
+</linearGradient>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#FBEA9A"/><stop offset="35%" stop-color="#E8C766"/><stop offset="65%" stop-color="#C9A227"/><stop offset="100%" stop-color="#8B5A2B"/>
+</linearGradient>
+<radialGradient id="goldOrb" cx="35%" cy="30%" r="80%">
+<stop offset="0%" stop-color="#FFF6C8"/><stop offset="45%" stop-color="#E8C766"/><stop offset="80%" stop-color="#B8860B"/><stop offset="100%" stop-color="#7A5510"/>
+</radialGradient>
+<linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#F2F5F7"/><stop offset="35%" stop-color="#C3CAD1"/><stop offset="65%" stop-color="#9AA1A8"/><stop offset="100%" stop-color="#5F666E"/>
+</linearGradient>
+<linearGradient id="bronzeGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#E8B96A"/><stop offset="50%" stop-color="#B8860B"/><stop offset="100%" stop-color="#6E4A12"/>
+</linearGradient>
+<linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#A9713F"/><stop offset="50%" stop-color="#8B5A2B"/><stop offset="100%" stop-color="#4E2E12"/>
+</linearGradient>
+<linearGradient id="clothGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#C9A227"/><stop offset="55%" stop-color="#8A6D1B"/><stop offset="100%" stop-color="#5C4A12"/>
+</linearGradient>
+<linearGradient id="clothSide" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#5C4A12"/><stop offset="50%" stop-color="#C9A227"/><stop offset="100%" stop-color="#5C4A12"/>
+</linearGradient>
+<linearGradient id="capGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#9A5424"/><stop offset="55%" stop-color="#6E3A14"/><stop offset="100%" stop-color="#3A1F0E"/>
+</linearGradient>
+<linearGradient id="sandGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#EAD9A8"/><stop offset="55%" stop-color="#D9C08A"/><stop offset="100%" stop-color="#A68B4E"/>
+</linearGradient>
+</defs><line x1="70" y1="30" x2="70" y2="580" stroke="#3A1F0E" stroke-width="17" stroke-linecap="round"/><line x1="70" y1="30" x2="70" y2="580" stroke="#8B5A2B" stroke-width="15" stroke-linecap="round"/><line x1="67" y1="30" x2="67" y2="580" stroke="#D9A05E" stroke-width="4" stroke-linecap="round" opacity="0.7"/><circle cx="70" cy="22" r="13" fill="url(#goldOrb)" stroke="#7A5510" stroke-width="2.5"/><circle cx="66" cy="18" r="4" fill="#FFF6C8"/><rect x="70" y="50" width="300" height="200" fill="url(#clothGrad)" stroke="#C9A227" stroke-width="4"/><rect x="82" y="62" width="276" height="176" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.4"/><path d="M 120,50 L 120,250" stroke="#000000" stroke-width="5" opacity="0.12"/><path d="M 180,50 L 180,250" stroke="#000000" stroke-width="5" opacity="0.12"/><path d="M 260,50 L 260,250" stroke="#000000" stroke-width="5" opacity="0.12"/><path d="M 320,50 L 320,250" stroke="#000000" stroke-width="5" opacity="0.12"/><path d="M 150,50 L 150,250" stroke="#FFFFFF" stroke-width="3" opacity="0.14"/><path d="M 210,50 L 210,250" stroke="#FFFFFF" stroke-width="3" opacity="0.14"/><path d="M 290,50 L 290,250" stroke="#FFFFFF" stroke-width="3" opacity="0.14"/><path d="M 350,50 L 350,250" stroke="#FFFFFF" stroke-width="3" opacity="0.14"/><path d="M 70,250 L 81,268 L 92,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 92,250 L 103,268 L 114,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 114,250 L 125,268 L 136,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 136,250 L 147,268 L 158,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 158,250 L 169,268 L 180,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 180,250 L 191,268 L 202,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 202,250 L 213,268 L 224,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 224,250 L 235,268 L 246,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 246,250 L 257,268 L 268,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 268,250 L 279,268 L 290,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 290,250 L 301,268 L 312,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 312,250 L 323,268 L 334,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 334,250 L 345,268 L 356,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><path d="M 356,250 L 367,268 L 378,250 Z" fill="url(#goldGrad)" stroke="#7A5510" stroke-width="1.5"/><circle cx="220" cy="120" r="24" fill="url(#goldOrb)" stroke="#7A5510" stroke-width="3"/><circle cx="212" cy="112" r="6" fill="#FFF6C8" opacity="0.85"/><line x1="252" y1="120" x2="264" y2="120" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="247" y1="135" x2="258" y2="141" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="236" y1="147" x2="242" y2="158" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="220" y1="151" x2="220" y2="163" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="205" y1="147" x2="199" y2="158" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="193" y1="136" x2="182" y2="142" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="189" y1="120" x2="177" y2="120" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="193" y1="105" x2="182" y2="99" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="204" y1="93" x2="198" y2="83" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="220" y1="89" x2="220" y2="77" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="235" y1="93" x2="241" y2="82" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><line x1="247" y1="104" x2="257" y2="98" stroke="#E8C766" stroke-width="4" stroke-linecap="round"/><text x="220" y="218" font-family="Noto Sans Arabic, sans-serif" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle" stroke="#000000" stroke-width="4" paint-order="stroke">قائد مصر</text>
+</svg>

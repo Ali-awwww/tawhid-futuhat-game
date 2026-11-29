@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<path d="M24 54 q-6 10 0 20" stroke="#3B2F1E" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="28" y="68" width="9" height="20" fill="#8A8D91" stroke="#3B2F1E" stroke-width="2"/>
+<rect x="44" y="70" width="9" height="18" fill="#8A8D91" stroke="#3B2F1E" stroke-width="2"/>
+<rect x="58" y="70" width="9" height="18" fill="#8A8D91" stroke="#3B2F1E" stroke-width="2"/>
+<ellipse cx="48" cy="58" rx="26" ry="20" fill="#8A8D91" stroke="#3B2F1E" stroke-width="2.5"/>
+<path d="M62 40 q-11 2 -9 15 q2 8 11 6 q6-4 4-12 q-1-7 -6-9 Z" fill="#7A7D81" stroke="#3B2F1E" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="70" cy="48" r="14" fill="#8A8D91" stroke="#3B2F1E" stroke-width="2.5"/>
+<path d="M80 52 q8 8 2 18 q-4 8 -12 6" fill="none" stroke="#3B2F1E" stroke-width="7" stroke-linecap="round"/>
+<path d="M80 52 q8 8 2 18 q-4 8 -12 6" fill="none" stroke="#8A8D91" stroke-width="4" stroke-linecap="round"/>
+<path d="M78 60 q6 2 8 8" stroke="#F5EFE0" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

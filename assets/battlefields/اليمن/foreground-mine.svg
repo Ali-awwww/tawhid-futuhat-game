@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="85.1 837 204 166" width="204" height="166">
+<defs>
+<linearGradient id="sky-اليمن" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec3e8"/><stop offset="0.55" stop-color="#a8d8ef"/><stop offset="1" stop-color="#e8f2e4"/></linearGradient>
+<linearGradient id="gnd-اليمن" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa860"/><stop offset="1" stop-color="#6d8a48"/></linearGradient>
+</defs>
+<g id="mine-left"><polygon points="103.1,985 124.1,949 153.5,939 185.0,954 220.7,937 250.10000000000002,958 271.1,985 " fill="#8a8a86"/><polygon points="124.1,949 153.5,939 176.6,966 143.0,977" fill="#6f6f6b"/><polygon points="220.7,937 250.10000000000002,958 227.0,977 197.6,964" fill="#a3a39e"/><polygon points="141,878 123,945 159,945" fill="#f2c230"/><polygon points="141,878 141,945 159,945" fill="#d99e12"/><polygon points="141,878 133,893 141,945" fill="#ffe27a" opacity="0.85"/><polygon points="177,855 157,945 197,945" fill="#f2c230"/><polygon points="177,855 177,945 197,945" fill="#d99e12"/><polygon points="177,855 168,870 177,945" fill="#ffe27a" opacity="0.85"/><polygon points="214,882 199,945 230,945" fill="#f2c230"/><polygon points="214,882 214,945 230,945" fill="#d99e12"/><polygon points="214,882 207,897 214,945" fill="#ffe27a" opacity="0.85"/><polygon points="240,901 227,945 252,945" fill="#f2c230"/><polygon points="240,901 240,945 252,945" fill="#d99e12"/><polygon points="240,901 234,916 240,945" fill="#ffe27a" opacity="0.85"/></g>
+</svg>

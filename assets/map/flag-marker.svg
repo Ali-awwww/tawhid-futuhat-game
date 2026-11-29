@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  علم أبيض صغير — علامة المنطقة المفتوحة/المفتوحة في خريطة «توحيد وفتوحات»
+  =====================================================================
+  - يُغرس في المنطقة المفتوحة (الحالة .region-conquered في states.css):
+    المبرمج يضع نسخة منه فوق مركز المنطقة، مثلاً:
+      <use href="flag-marker.svg#flag-marker" transform="translate(cx-30, cy-70)" width="60" height="80"/>
+    أو يضمّنه inline داخل map.svg ويستدعيه بـ <use href="#flag-marker">.
+  - العلم أبيض مستطيل بإطار ذهبي رفيع، مكتوب عليه «الله أكبر» على سطرين،
+    على سارية خشبية بكرة ذهبية في الأعلى — نفس راية اللعبة (لا تمثال).
+  - لا يعتمد على أي خط خارجي: font-family احتياطي بخطوط عربية نظامية.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 80" width="60" height="80" role="img" aria-label="علم أبيض مكتوب عليه الله أكبر">
+  <title>علم أبيض — الله أكبر</title>
+  <desc>سارية خشبية تحمل علماً أبيض مستطيلاً مكتوباً عليه «الله أكبر» على سطرين.</desc>
+
+  <g id="flag-marker">
+    <!-- السارية -->
+    <rect x="5" y="4" width="3" height="74" rx="1" fill="#6B4F2A"/>
+    <!-- كرة ذهبية في أعلى السارية -->
+    <circle cx="6.5" cy="4" r="2.5" fill="#D4AF37"/>
+    <!-- العلم الأبيض -->
+    <rect x="8" y="6" width="50" height="32" rx="1" fill="#FFFFFF" stroke="#C9A227" stroke-width="1"/>
+    <!-- طيّة خفيفة في القماش (ظل رمادي فاتح جداً) -->
+    <rect x="8" y="6" width="50" height="32" rx="1" fill="none" stroke="#000000" stroke-opacity="0.06" stroke-width="1"/>
+    <!-- النص: «الله أكبر» على سطرين -->
+    <text x="33" y="20" text-anchor="middle" font-family="'Traditional Arabic','Amiri','Noto Naskh Arabic',serif" font-size="12" fill="#111111">الله</text>
+    <text x="33" y="33" text-anchor="middle" font-family="'Traditional Arabic','Amiri','Noto Naskh Arabic',serif" font-size="12" fill="#111111">أكبر</text>
+  </g>
+</svg>
